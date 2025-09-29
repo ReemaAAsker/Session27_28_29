@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Auto foucs</title>
+
+    </head>
+
+    <body>
+        <input id="secound" type="text" placeholder="secound name">
+
+        <input id="text" type="text" placeholder="first name">
+        <button id="btn">click</button>
+
+        <script>
+
+            let btn = document.getElementById("btn");
+            let txt = document.getElementById("text");
+            let secound = document.getElementById("secound");
+
+            btn.onclick = function () {
+                this.style.background = "blue";
+            }
+
+
+            onload = function () {
+
+
+                txt.focus();
+
+            }
+            secound.oncontextmenu = function () {
+                console.log("1")
+            }
+
+        </script>
+    </body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BOM (Browser Object Model)</title>
+        <style>
+            body {
+
+                width: 5000px;
+                height: 8000px;
+            }
+
+            #up {
+                width: 40px;
+                height: 40px;
+                border: none;
+                background-color: chocolate;
+                color: white;
+                cursor: pointer;
+                position: fixed;
+                right: 10px;
+                bottom: 10px;
+                display: none;
+
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <button id="up">up</button>
+        <!-- 
+        Scroll
+         -->
+        <script>
+            let up = document.getElementById("up");
+
+            onscroll = function () {
+                if (scrollY > 600) {
+                    up.style.display = "block";
+                } else {
+                    up.style.display = "none";
+                }
+
+            }
+            up.onclick = function () {
+                scroll({
+                    left: 0,
+                    top: 0,
+                    behavior: "smooth"
+
+                });
+            }
+
+            // window.scrollBy(100, 100)
+            // window.scrollBy(100, 100)
+            // window.scrollBy(100, 100)
+            // window.scrollBy(100, 100)
+            // window.scrollBy(100, 100)
+            // window.scrollBy(100, 100)
+            // window.scrollBy(100, 100)
+            // window.scrollBy(100, 100)
+
+
+            // console.log(scrollX)
+            // console.log(scrollY)
+
+        </script>
+    </body>
+
+</html>

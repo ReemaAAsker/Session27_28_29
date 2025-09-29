@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gallery</title>
+        <style>
+            .photoes img {
+                width: 200px;
+                height: 200px;
+                border: 5px solid grey;
+            }
+
+            .photoes img:hover {
+                border: 6px solid rgb(65, 69, 95);
+            }
+
+            .main img {
+                width: 840px;
+                height: 700px;
+                border: 5px solid saddlebrown;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div class="gallery">
+
+            <div class="photoes">
+                <img onclick="main_ph.src=this.src" src="images/1.jpg" alt="test">
+                <img onclick="main_ph.src=this.src" src="images/2.jpg" alt="test">
+                <img onclick="main_ph.src=this.src" src="images/3.jpg" alt="test">
+                <img onclick="main_ph.src=this.src" src="images/4.jpg" alt="test">
+            </div>
+            <div class="main">
+                <img src="images/1.jpg" alt="test" name="main_ph">
+            </div>
+            <div class="photoes">
+                <img onmouseenter="main_ph.src=this.src" src="images/1.jpg" alt="test">
+                <img onmouseenter="main_ph.src=this.src" src="images/2.jpg" alt="test">
+                <img onmouseenter="main_ph.src=this.src" src="images/3.jpg" alt="test">
+                <img onmouseenter="main_ph.src=this.src" src="images/4.jpg" alt="test">
+            </div>
+
+        </div>
+
+
+        <!-- <script src="" ></script> -->
+    </body>
+
+</html>
